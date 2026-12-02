@@ -76,6 +76,7 @@ nav:
           - Creating Styles: user/guide/creating-styles.md
           - Dynamic Styles: user/guide/dynamic-styles.md
           - Importing Data: user/guide/importing_data.md
+          - Time Series and Boundary Versions: user/guide/time-and-boundary-versions.md
           - Related Tables: user/guide/related-tables.md
           - Widgets and Filters: user/guide/widgets-and-filters.md
           - Adding Users and Groups: user/guide/adding-users-groups.md
