@@ -21,6 +21,8 @@ At the same time, when importing users are allowed to import multiple values acr
 
 See [Importing Data](https://unicef-drp.github.io/GeoSight-OS-Documentation/user/guide/importing_data/#long-format) for more details on how to configure date-time during the importing process.
 
+See [Time Series and Boundary Versions](../guide/time-and-boundary-versions.md) for which value a project shows when an area has values for several dates or boundary versions.
+
 ## Project Date-Time Configurations
 
 Within projects, users can configure various analysis tools to improve user comprehension of the datasets.

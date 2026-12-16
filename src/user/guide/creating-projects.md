@@ -1,5 +1,5 @@
 ---
-title: GeoSight-OS Documentation Home - Creating a Projet
+title: GeoSight-OS Documentation Home - Creating a Project
 summary: GeoSight is UNICEF's geospatial web-based business intelligence platform.
     - Tim Sutton
 date: 2024-09-01
@@ -80,6 +80,8 @@ If a Project is intended for visualizing indicator data (layers), configure the 
 
     b. Concept UUID
         This option joins indicator data with geographic boundaries using the **Concept UUID** field.
+
+    See [Time Series and Boundary Versions](time-and-boundary-versions.md) for examples of what each option shows.
 
 
 ### Other General Settings
